@@ -820,16 +820,7 @@ export default function ExcelImportModal() {
         </div>
 
         {/* Footer */}
-        <div className="p-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0 select-none">
-          <button 
-            type="button"
-            onClick={handleDeleteAllBookings}
-            disabled={loading}
-            className="px-4 py-2 bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/20 dark:hover:bg-rose-900/30 text-rose-600 dark:text-rose-400 rounded-lg text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5"
-          >
-            ลบการจองทั้งหมดในระบบ
-          </button>
-
+        <div className="p-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-end shrink-0 select-none">
           <div className="flex items-center gap-2.5">
             <button 
               onClick={handleClose}
